@@ -6,7 +6,7 @@ The primary goal of this project, which is a continuation of a [previous collabo
 
 We genotyped over 6,000 lines (including all common stock-center accessions) using 149 genome-wide SNPs.  Our primary purpose was to detect identical and heterozygous individuals, but we also sought to get a better picture of population structure. [A first paper describing these data](http://www.plosgenetics.org/article/info:doi/10.1371/journal.pgen.1000843) has been published.
 
-The sample for 250k SNP genotyping was selected based on the 149-SNP data, and contains several large regional "population" samples as well as a geographically diverse selection of lines.  The latest version of the data are here (all accessions have been submitted to the stock center).  In [Atwell et al. (2010)](http://www.nature.com/nature/journal/v465/n7298/full/nature08800.html) we described an initial attempt at GWAS using a subset of these data, thus realizing the major objective of this project.  Further publications utilizing the full data are in preparation.
+The sample for 250k SNP genotyping was selected based on the 149-SNP data, and contains several large regional "population" samples as well as a geographically diverse selection of lines.  The latest version of the data are [here](https://github.com/Gregor-Mendel-Institute/atpolydb/blob/master/250k_snp_data/call_method_75.tar.gz) (all accessions have been submitted to the stock center).  In [Atwell et al. (2010)](http://www.nature.com/nature/journal/v465/n7298/full/nature08800.html) we described an initial attempt at GWAS using a subset of these data, thus realizing the major objective of this project.  Further publications utilizing the full data are in preparation.
 
 # Original project abstract
 
